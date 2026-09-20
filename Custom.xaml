@@ -1,0 +1,393 @@
+
+<!--
+    关于图片来源
+    明日方舟与终末地采用的是森空岛分区图片
+    其余用的是b站头像(主要是明日方舟头像不是阿米娅)
+-->
+<!-- 启动游戏本体-->
+<local:MyCard Title="游戏" Margin="0,0,0,15" CanSwap="True">
+    <StackPanel Margin="25,20,23,15">
+
+        <!-- 第一行-->
+        <StackPanel Orientation="Horizontal" HorizontalAlignment="Left" Margin="0 10 0 0">
+            <!-- 原神-->
+            <StackPanel Width="85" Margin="0 0 5 0">
+                <local:MyButton Height="85" ToolTip="原审启动"
+                    ColorType="Highlight"
+                    EventType="打开文件"
+                    EventData="D:\miHoYo Launcher\games\Genshin Impact Game\YuanShen.exe">
+                    <StackPanel>
+                        <Image
+                            Source="https://i1.hdslb.com/bfs/face/853c4a846793dfbdafd8f16a40d6d8065bdb7c6f.jpg@240w_240h_1c_1s_!web-avatar-search-videos.png"
+                            Stretch="Uniform" Height="50"
+                            RenderOptions.BitmapScalingMode="Fant" />
+                        <TextBlock Text="原神" HorizontalAlignment="Center" Margin="0 5 0 0"
+                            FontSize="11" />
+                    </StackPanel>
+                </local:MyButton>
+            </StackPanel>
+
+            <!-- 崩铁-->
+            <StackPanel Width="85" Margin="0 0 5 0">
+                <local:MyButton Height="85" ToolTip="正在偷取赛博龙脉"
+                    ColorType="Highlight"
+                    EventType="打开文件"
+                    EventData="D:\miHoYo Launcher\games\Star Rail Game\StarRail.exe">
+                    <StackPanel>
+                        <Image
+                            Source="https://i1.hdslb.com/bfs/face/c27e19b8861be105b9d80b6743756c35027ae736.jpg@96w_96h_1c_1s_!web-avatar.png"
+                            Stretch="Uniform" Height="50"
+                            RenderOptions.BitmapScalingMode="Fant" />
+                        <TextBlock Text="崩坏：星穹铁道" HorizontalAlignment="Center" Margin="0 5 0 0"
+                            FontSize="11" />
+                    </StackPanel>
+                </local:MyButton>
+            </StackPanel>
+
+            <!-- zzz-->
+            <StackPanel Width="85" Margin="0 0 5 0">
+                <local:MyButton Height="85" ToolTip="六倍电费哈哈"
+                    ColorType="Highlight"
+                    EventType="打开文件"
+                    EventData="D:\miHoYo Launcher\games\ZenlessZoneZero Game\ZenlessZoneZero.exe">
+                    <StackPanel>
+                        <Image
+                            Source="https://i1.hdslb.com/bfs/face/07d877d0796437a319c714f2ca57fc60af9d05ee.jpg@96w_96h_1c_1s_!web-avatar.png"
+                            Stretch="Uniform" Height="50"
+                            RenderOptions.BitmapScalingMode="Fant" />
+                        <TextBlock Text="绝区零" HorizontalAlignment="Center" Margin="0 5 0 0"
+                            FontSize="11" />
+                    </StackPanel>
+                </local:MyButton>
+            </StackPanel>
+
+            <StackPanel Width="85" Margin="0 0 5 0">
+                <!-- 明日方舟-->
+                <local:MyButton Height="85" ToolTip="为斯卡蒂献上心脏"
+                    ColorType="Highlight"
+                    EventType="打开文件"
+                    EventData="D:\Hypergryph Launcher\games\Arknights Game\Arknights.exe">
+                    <StackPanel>
+                        <Image
+                            Source="https://bbs.hycdn.cn/asset/rhodes_island.png"
+                            Stretch="Uniform" Height="50"
+                            RenderOptions.BitmapScalingMode="Fant" />
+                        <TextBlock Text="明日方舟" HorizontalAlignment="Center" Margin="0 5 0 0"
+                            FontSize="11" />
+                    </StackPanel>
+                </local:MyButton>
+            </StackPanel>
+            <!-- 终末地-->
+            <StackPanel Width="85" Margin="0 0 5 0">
+                <local:MyButton Height="85" ToolTip="老大我们这样真能拉新人来拉电线吗"
+                    ColorType="Highlight"
+                    EventType="打开文件"
+                    EventData="D:\Hypergryph Launcher\games\Endfield Game\Endfield.exe">
+                    <StackPanel>
+                        <Image
+                            Source="https://bbs.hycdn.cn/asset/endfield.png"
+                            Stretch="Uniform" Height="50"
+                            RenderOptions.BitmapScalingMode="Fant" />
+                        <TextBlock Text="明日方舟：终末地" HorizontalAlignment="Center" Margin="0 5 0 0"
+                            FontSize="11" />
+                    </StackPanel>
+                </local:MyButton>
+            </StackPanel>
+
+        </StackPanel>
+        <!-- 第二行-->
+        <StackPanel Orientation="Horizontal" HorizontalAlignment="Left" Margin="0 10 0 0">
+            <StackPanel Width="85" Margin="0 0 5 0">
+                <!-- 三角洲-->
+                <local:MyButton Height="85" ToolTip="晚安，阿列克谢教官"
+                    ColorType="Highlight"
+                    EventType="打开文件"
+                    EventData="D:\Delta Force\launcher\delta_force_launcher.exe">
+                    <StackPanel>
+                        <Image
+                            Source="https://i2.hdslb.com/bfs/face/d990fa3fa3efd36282de2cf0b9da75874ce95e69.jpg@96w_96h_1c_1s_!web-avatar.png"
+                            Stretch="Uniform" Height="50"
+                            RenderOptions.BitmapScalingMode="Fant" />
+                        <TextBlock Text="三角洲" HorizontalAlignment="Center" Margin="0 5 0 0"
+                            FontSize="11" />
+                    </StackPanel>
+                </local:MyButton>
+            </StackPanel>
+
+            <!-- 洛克王国-->
+            <StackPanel Width="85" Margin="0 0 5 0">
+                <local:MyButton Height="85" ToolTip="我想起来了，我，我其实是小洛克啊"
+                    ColorType="Highlight"
+                    EventType="打开文件"
+                    EventData="D:\洛克王国_世界\洛克王国：世界(2002304)\WeGameLauncher\launcher.exe">
+                    <StackPanel>
+                        <Image
+                            Source="https://i2.hdslb.com/bfs/face/471e5b6c7024c5caff82109e26145c7ccc73661d.jpg@96w_96h_1c_1s_!web-avatar.png"
+                            Stretch="Uniform" Height="50"
+                            RenderOptions.BitmapScalingMode="Fant" />
+                        <TextBlock Text="洛克王国：世界" HorizontalAlignment="Center" Margin="0 5 0 0"
+                            FontSize="11" />
+                    </StackPanel>
+                </local:MyButton>
+            </StackPanel>
+
+            <!-- 星布谷地-->
+            <StackPanel Width="85" Margin="0 0 5 0">
+                <local:MyButton Height="85" ToolTip="太好了没有房贷"
+                    ColorType="Highlight"
+                    EventType="打开文件"
+                    EventData="D:\miHoYo Launcher\PetitPlanet Launcher\games\PetitPlanet Game\PetitPlanet.exe">
+                    <StackPanel>
+                        <Image
+                            Source="https://i2.hdslb.com/bfs/face/1038ad4682a9784daaade52b8172766b492aeca2.jpg@96w_96h_1c_1s_!web-avatar.png"
+                            Stretch="Uniform" Height="50"
+                            RenderOptions.BitmapScalingMode="Fant" />
+                        <TextBlock Text="星布谷地" HorizontalAlignment="Center" Margin="0 5 0 0"
+                            FontSize="11" />
+                    </StackPanel>
+                </local:MyButton>
+            </StackPanel>
+
+            <!-- 明日方舟（模拟器）-->
+            <StackPanel Width="85" Margin="0 0 5 0">
+                <local:MyButton Height="85" ToolTip="牛牛比我玩的熟"
+                    ColorType="Highlight"
+                    EventType="打开文件"
+                    EventData="E:\game\autoplay\MAA\明日方舟.lnk">
+                    <StackPanel>
+                        <Image
+                            Source="https://bbs.hycdn.cn/asset/rhodes_island.png"
+                            Stretch="Uniform" Height="50"
+                            RenderOptions.BitmapScalingMode="Fant" />
+                        <TextBlock Text="明日方舟(模拟器)" HorizontalAlignment="Center" Margin="0 5 0 0"
+                            FontSize="11" />
+                    </StackPanel>
+                </local:MyButton>
+            </StackPanel>
+
+            <!-- 植物娘大战僵尸-->
+            <StackPanel Width="85" Margin="0 0 5 0">
+                <local:MyButton Height="85" ToolTip="总有一天，就是今天"
+                    ColorType="Highlight"
+                    EventType="打开文件"
+                    EventData="E:\game\plant vs zombies\PlantGirlsVsZombies\Lawn.exe">
+                    <StackPanel>
+                        <Image
+                            Source="https://i2.hdslb.com/bfs/face/6813ca13d7e185d26b27a2ed268e16a3b405dbeb.jpg@96w_96h_1c_1s_!web-avatar.png"
+                            Stretch="Uniform" Height="50"
+                            RenderOptions.BitmapScalingMode="Fant" />
+                        <TextBlock Text="植物娘大战僵尸" HorizontalAlignment="Center" Margin="0 5 0 0"
+                            FontSize="11" />
+                    </StackPanel>
+                </local:MyButton>
+            </StackPanel>
+        </StackPanel>
+    </StackPanel>
+</local:MyCard>
+
+<!-- 服务器-->
+<local:MyCard Title="服务器" Margin="0,0,0,15" CanSwap="True">
+    <StackPanel Margin="25,20,23,15">
+        <local:MyButton Margin="0 10 0 0" Height="35" HorizontalAlignment="Stretch"
+            Padding="13,0,13,0" ColorType="Highlight" Text="胡萝卜服务器"
+            EventType="打开文件" EventData="E:\game\Minecraft\mc pc\TUMC\HMCL-3.6.12.exe" />
+        <local:MyButton Margin="0 10 0 0" Height="35" HorizontalAlignment="Stretch"
+            Padding="13,0,13,0" ColorType="Highlight" Text="启动 Bingo 服务器"
+            EventType="打开文件" EventData="E:\game\Minecraft\mc servers\bingo\start.bat" />
+    </StackPanel>
+</local:MyCard>
+
+<!-- 启动脚本-->
+<local:MyCard Title="杂项" Margin="0,0,0,15" CanSwap="True" IsSwaped="True">
+    <StackPanel Margin="25,20,23,15">
+        <StackPanel Orientation="Horizontal" HorizontalAlignment="Left" Margin="0 10 0 0">
+            <StackPanel Width="85" Margin="0 0 5 0">
+                <local:MyButton Height="85" ToolTip="今晚吃牛角包"
+                    ColorType="Highlight"
+                    EventType="打开文件"
+                    EventData="D:\miHoYo Launcher\launcher.exe">
+                    <StackPanel>
+                        <Image
+                            Source="https://i1.hdslb.com/bfs/face/4d682a5b304fc52681d712df0635d276d51044a7.jpg@96w_96h_1c_1s_!web-avatar.png"
+                            Stretch="Uniform" Height="50"
+                            RenderOptions.BitmapScalingMode="Fant" />
+                        <TextBlock Text="米哈游启动器" HorizontalAlignment="Center" Margin="0 5 0 0"
+                            FontSize="11" />
+                    </StackPanel>
+                </local:MyButton>
+            </StackPanel>
+
+            <StackPanel Width="85" Margin="0 0 5 0">
+                <local:MyButton Height="85" ToolTip="海猫Ocean Cat 你得给劲啊"
+                    ColorType="Highlight"
+                    EventType="打开文件"
+                    EventData="D:\Hypergryph Launcher\Launcher.exe">
+                    <StackPanel>
+                        <Image
+                            Source="https://i1.hdslb.com/bfs/face/5fc532836216d700f0f85d28bae5cb8a7d60a125.jpg@96w_96h_1c_1s_!web-avatar.png"
+                            Stretch="Uniform" Height="50"
+                            RenderOptions.BitmapScalingMode="Fant" />
+                        <TextBlock Text="鹰角启动器" HorizontalAlignment="Center" Margin="0 5 0 0"
+                            FontSize="11" />
+                    </StackPanel>
+                </local:MyButton>
+            </StackPanel>
+        </StackPanel>
+
+        <StackPanel Orientation="Horizontal" HorizontalAlignment="Left" Margin="0 10 0 0">
+            <StackPanel Width="85" Margin="0 0 5 0">
+                <local:MyButton Height="85" ToolTip="梦开始的地方"
+                    ColorType="Highlight"
+                    EventType="打开文件"
+                    EventData="E:\game\autoplay\betterGI\BetterGI.exe">
+                    <StackPanel>
+                        <Image
+                            Source="https://mirrorchyan.com/api/misc/static/project/BGIv2.png"
+                            Stretch="Uniform" Height="50"
+                            RenderOptions.BitmapScalingMode="Fant" />
+                        <TextBlock Text="betterGI" HorizontalAlignment="Center" Margin="0 5 0 0"
+                            FontSize="11" />
+                    </StackPanel>
+                </local:MyButton>
+            </StackPanel>
+
+            <StackPanel Width="85" Margin="0 0 5 0">
+                <local:MyButton Height="85" ToolTip="大声告诉我今天周几"
+                    ColorType="Highlight"
+                    EventType="打开文件"
+                    EventData="E:\game\autoplay\SRA\start.bat">
+                    <StackPanel>
+                        <Image
+                            Source="https://mirrorchyan.com/api/misc/static/project/StarRailAssistant.png"
+                            Stretch="Uniform" Height="50"
+                            RenderOptions.BitmapScalingMode="Fant" />
+                        <TextBlock Text="SRAssistant" HorizontalAlignment="Center" Margin="0 5 0 0"
+                            FontSize="11" />
+                    </StackPanel>
+                </local:MyButton>
+            </StackPanel>
+
+            <StackPanel Width="85" Margin="0 0 5 0">
+                <local:MyButton Height="85" ToolTip="圆圆鲨很不高兴为您服务"
+                    ColorType="Highlight"
+                    EventType="打开文件"
+                    EventData="E:\game\autoplay\ZenlesZoneZero\OneDragon-RuntimeLauncher.exe">
+                    <StackPanel>
+                        <Image
+                            Source="https://mirrorchyan.com/api/misc/static/project/ZZZ-OD.png"
+                            Stretch="Uniform" Height="50"
+                            RenderOptions.BitmapScalingMode="Fant" />
+                        <TextBlock Text="ZZZOneDragon" HorizontalAlignment="Center" Margin="0 5 0 0"
+                            FontSize="11" />
+                    </StackPanel>
+                </local:MyButton>
+            </StackPanel>
+
+            <StackPanel Width="85" Margin="0 0 5 0">
+                <local:MyButton Height="85" ToolTip="你找到牛牛了"
+                    ColorType="Highlight"
+                    EventType="打开文件"
+                    EventData="E:\game\autoplay\MAA\MAA.exe">
+                    <StackPanel>
+                        <Image
+                            Source="https://mirrorchyan.com/api/misc/static/project/maa-logo_512x512.png"
+                            Stretch="Uniform" Height="50"
+                            RenderOptions.BitmapScalingMode="Fant" />
+                        <TextBlock Text="MAA" HorizontalAlignment="Center" Margin="0 5 0 0"
+                            FontSize="11" />
+                    </StackPanel>
+                </local:MyButton>
+            </StackPanel>
+
+            <StackPanel Width="85" Margin="0 0 5 0">
+                <local:MyButton Height="85" ToolTip="鹈 鹕 灌 顶"
+                    ColorType="Highlight"
+                    EventType="打开文件"
+                    EventData="E:\game\autoplay\MaaEnd\MaaEnd.exe">
+                    <StackPanel>
+                        <Image
+                            Source="https://mirrorchyan.com/api/misc/static/project/MaaEnd-Tiny-256.png"
+                            Stretch="Uniform" Height="50"
+                            RenderOptions.BitmapScalingMode="Fant" />
+                        <TextBlock Text="MAAEND" HorizontalAlignment="Center" Margin="0 5 0 0"
+                            FontSize="11" />
+                    </StackPanel>
+                </local:MyButton>
+            </StackPanel>
+        </StackPanel>
+
+        <!-- 第三行-->
+        <StackPanel Orientation="Horizontal" HorizontalAlignment="Left" Margin="0 10 0 0">
+            <StackPanel Width="85" Margin="0 0 5 0">
+                <local:MyButton Height="85" ToolTip="MaaYYs"
+                    ColorType="Highlight"
+                    EventType="打开文件"
+                    EventData="E:\game\autoplay\MaaYYs\mxu.exe">
+                    <StackPanel>
+                        <Image
+                            Source="https://mirrorchyan.com/api/misc/static/project/MaaYYs.png"
+                            Stretch="Uniform" Height="50"
+                            RenderOptions.BitmapScalingMode="Fant" />
+                        <TextBlock Text="MaaYYs" HorizontalAlignment="Center" Margin="0 5 0 0"
+                            FontSize="11" />
+                    </StackPanel>
+                </local:MyButton>
+            </StackPanel>
+
+        </StackPanel>
+    </StackPanel>
+</local:MyCard>
+
+<!-- SRA 兑换码-->
+<local:MyCard Title="崩铁兑换码" Margin="0,0,0,15" CanSwap="True">
+    <StackPanel Margin="25,40,23,15">
+        <StackPanel Orientation="Horizontal" Height="50" Width="800">
+            <TextBlock Text="兑换码：" VerticalAlignment="Center" />
+            <local:MyTextBox Margin="3" Name="sraRedeemArgs" Height="30" Width="380" />
+        </StackPanel>
+        <StackPanel Orientation="Horizontal" HorizontalAlignment="Center">
+            <local:MyButton Text="运行兑换"
+                Margin="0,0,10,0" Width="140" Height="35" HorizontalAlignment="Left"
+                Padding="13,0,13,0" ColorType="Highlight" EventType="打开文件"
+                EventData="{Binding ElementName=sraRedeemArgs,Path=Text,StringFormat=powershell.exe|-NoExit -NoProfile -ExecutionPolicy Bypass -File E:/game/autoplay/SRA/验证码/Redeem-SRACode.ps1 {0}}"
+                ToolTip="运行 Redeem-SRACode.ps1" />
+        </StackPanel>
+    </StackPanel>
+</local:MyCard>
+
+
+<!-- 下载部分-->
+<local:MyCard Title="下载" Margin="0,0,0,15" CanSwap="True">
+    <StackPanel Margin="25,40,23,15">
+        <local:MyHint IsWarn="True" Text="链接必须为以http://或https://开头的网址，部分网址可能无法下载" />
+        <StackPanel Orientation="Horizontal" Height="50" Width="800">
+            <TextBlock Text="下载链接：" VerticalAlignment="Center" />
+            <local:MyTextBox Margin="3" Name="web" Height="30" Width="380" />
+        </StackPanel>
+        <StackPanel Orientation="Horizontal" HorizontalAlignment="Center">
+            <local:MyButton EventType="下载文件" EventData="{Binding ElementName=web,Path=Text}"
+                Text="开始下载" Margin="0,0,10,0" Width="140" Height="35" HorizontalAlignment="Left"
+                Padding="13,0,13,0" ColorType="Highlight" />
+        </StackPanel>
+    </StackPanel>
+</local:MyCard>
+
+<!-- 辅助部分-->
+<local:MyCard Title="辅助" Margin="0,0,0,15">
+    <StackPanel Margin="25,40,23,15">
+        <!-- 第一行 -->
+        <local:MyHint IsWarn="False" Text="测试专用" />
+
+        <!-- 第二行 -->
+        <StackPanel Orientation="Horizontal" HorizontalAlignment="Center" Margin="0,10,0,0">
+            <local:MyButton Margin="0,0,10,0" Width="140" Height="35" HorizontalAlignment="Left"
+                Padding="13,0,13,0" ColorType="Highlight" Text="刷新主页" EventType="刷新主页" />
+            <local:MyButton Margin="0,0,10,0" Width="140" Height="35" HorizontalAlignment="Left"
+                Padding="13,0,13,0" ColorType="Highlight" Text="定位文件" EventType="打开文件"
+                EventData="explorer.exe|/select,Custom.xaml" ToolTip="定位XAML" />
+            <local:MyButton Margin="0,0,10,0" Width="140" Height="35" HorizontalAlignment="Left"
+                Padding="13,0,13,0" ColorType="Highlight" Text="下载路径" EventType="打开文件"
+                EventData="D:\users\download" ToolTip="下载文件夹" />
+        </StackPanel>
+    </StackPanel>
+</local:MyCard>
