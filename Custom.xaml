@@ -82,7 +82,7 @@
                 <local:MyButton Height="85" ToolTip="老大我们这样真能拉新人来拉电线吗"
                     ColorType="Highlight"
                     EventType="打开文件"
-                    EventData="D:\Hypergryph Launcher\games\Endfield Game\Endfield.exe">
+                    EventData="E:\game\Minecraft\mc pc\pcl\MaaEnd\MaaEnd.exe">
                     <StackPanel>
                         <Image
                             Source="https://bbs.hycdn.cn/asset/endfield.png"
